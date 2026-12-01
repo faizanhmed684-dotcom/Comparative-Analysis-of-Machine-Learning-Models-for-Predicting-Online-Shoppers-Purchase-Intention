@@ -1,0 +1,2 @@
+# Comparative-Analysis-of-Machine-Learning-Models-for-Predicting-Online-Shoppers-Purchase-Intention
+Machine Learning project that predicts whether an online shopper will make a purchase, using browsing behaviour from 12,330 website sessions. It compares seven models (Logistic Regression, Decision Tree, Random Forest, KNN, SVM, Gradient Boosting, XGBoost) with tuning and evaluation. PageValues was the most important feature.
